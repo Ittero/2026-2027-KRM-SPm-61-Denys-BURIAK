@@ -1,0 +1,67 @@
+{
+  "request": {
+    "version": "v1",
+    "from_id": 2,
+    "to_id": 7,
+    "format": "csv"
+  },
+  "registration_status": 202,
+  "registration": {
+    "job_id": "18bbb3fe6f8c490aa7173044bb11e4da",
+    "state": "queued",
+    "attempt_number": 0,
+    "status_url": "/exports/18bbb3fe6f8c490aa7173044bb11e4da"
+  },
+  "events": [
+    {
+      "state": "queued",
+      "active_attempts": 0
+    },
+    {
+      "state": "running",
+      "attempt": 1,
+      "attempt_id": "894751b05aa34bf2a18e40b6bc5186c5",
+      "flushed_record_ids": [
+        2,
+        3
+      ],
+      "early_file_status": 409
+    },
+    {
+      "state": "succeeded",
+      "attempt": 1,
+      "rows": 6,
+      "bytes": 244,
+      "sha256": "0d39cd45c557b89b014fb73575a50b6073f1a7f029241a7e9401cbf8b193fb4a"
+    }
+  ],
+  "batch_rows": 2,
+  "cumulative_rows": [
+    2,
+    4,
+    6
+  ],
+  "final_status": {
+    "job_id": "18bbb3fe6f8c490aa7173044bb11e4da",
+    "state": "succeeded",
+    "attempt_number": 1,
+    "status_url": "/exports/18bbb3fe6f8c490aa7173044bb11e4da",
+    "rows": 6,
+    "bytes": 244,
+    "sha256": "0d39cd45c557b89b014fb73575a50b6073f1a7f029241a7e9401cbf8b193fb4a",
+    "file_url": "/exports/18bbb3fe6f8c490aa7173044bb11e4da/file"
+  },
+  "history": [
+    {
+      "id": "894751b05aa34bf2a18e40b6bc5186c5",
+      "number": 1,
+      "started": 1796851716.1885576,
+      "ended": 1796851716.543694,
+      "outcome": "succeeded"
+    }
+  ],
+  "download_filename": "measurements.csv",
+  "sql_match": true,
+  "sha256": "0d39cd45c557b89b014fb73575a50b6073f1a7f029241a7e9401cbf8b193fb4a",
+  "capture_conditions": "worker started after registration; paused after first flush for the running screenshot"
+}

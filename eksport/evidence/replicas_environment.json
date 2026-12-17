@@ -1,0 +1,111 @@
+{
+  "python": "3.12.16",
+  "sqlite": "3.53.1",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "batch": 1024,
+  "dispatch": "signal",
+  "poll_interval_ms": 20,
+  "records": 130000,
+  "orders": [
+    [
+      1,
+      4,
+      2
+    ],
+    [
+      4,
+      1,
+      2
+    ],
+    [
+      2,
+      1,
+      4
+    ],
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      2,
+      4,
+      1
+    ],
+    [
+      4,
+      2,
+      1
+    ]
+  ],
+  "seed": 3017,
+  "reference": [
+    {
+      "position": 1,
+      "lo": 1,
+      "hi": 120000,
+      "bytes": 4584710,
+      "sha256": "e2704d6b0528dc9234aa522c0153967382b9219cb06743153eeba61c21366463"
+    },
+    {
+      "position": 2,
+      "lo": 1001,
+      "hi": 1500,
+      "bytes": 17686,
+      "sha256": "85a620aefb642c5fbadd8c57382a924db906bff306920370a7d99c23c40f885a"
+    },
+    {
+      "position": 3,
+      "lo": 2001,
+      "hi": 122000,
+      "bytes": 4593666,
+      "sha256": "bf00264652832df10142f9746fbe2155918b26ccd9aaa497ecd2cb900d8dc2ed"
+    },
+    {
+      "position": 4,
+      "lo": 3001,
+      "hi": 3500,
+      "bytes": 18186,
+      "sha256": "ad6f15756f9989989ce2c635656b293a553d704dcb20955f410b585da4d2a031"
+    },
+    {
+      "position": 5,
+      "lo": 4001,
+      "hi": 124000,
+      "bytes": 4599666,
+      "sha256": "2bd1f6a3d5e5008673b94365b598bc47ed3fd266183eba2e87ce93bbf0456cb2"
+    },
+    {
+      "position": 6,
+      "lo": 5001,
+      "hi": 5500,
+      "bytes": 18191,
+      "sha256": "357c9d70e668924bd5da80e1dc6fa8488bb334dc613969c6bf4fb6146b962733"
+    },
+    {
+      "position": 7,
+      "lo": 6001,
+      "hi": 126000,
+      "bytes": 4605666,
+      "sha256": "e2cda04f18924c8c0a4b95fc2397ac82aed2341e3681771df86daae791b93fa1"
+    },
+    {
+      "position": 8,
+      "lo": 7001,
+      "hi": 7500,
+      "bytes": 18191,
+      "sha256": "e3d58f74762e5e46c8f2ab2b5694ef6532b9bbd4ed5f633e5df20470c281ba85"
+    }
+  ]
+}

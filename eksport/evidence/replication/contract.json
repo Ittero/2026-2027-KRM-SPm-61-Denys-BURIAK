@@ -1,0 +1,73 @@
+{
+  "intervals": 300,
+  "empty_intervals": 38,
+  "verified_files": 1200,
+  "query_plan": [
+    "SEARCH signals USING INTEGER PRIMARY KEY (rowid>? AND rowid<?)"
+  ],
+  "rejected_changes": {
+    "missing": "count",
+    "duplicate": "count",
+    "swap": "row 1, record_id",
+    "lost_null": "row 2, value_milli",
+    "changed_note": "row 5, note"
+  },
+  "input": [
+    [
+      1,
+      "S1",
+      0,
+      0,
+      ""
+    ],
+    [
+      2,
+      "S2",
+      60,
+      null,
+      "два\nрядки"
+    ],
+    [
+      4,
+      "S1",
+      180,
+      -7,
+      "він сказав \"так\""
+    ],
+    [
+      7,
+      "S1",
+      360,
+      0,
+      ","
+    ],
+    [
+      11,
+      "S2",
+      600,
+      81,
+      "ї, ґ, є"
+    ],
+    [
+      12,
+      "S3",
+      660,
+      null,
+      ""
+    ],
+    [
+      19,
+      "S1",
+      1080,
+      3,
+      " leading and trailing "
+    ],
+    [
+      23,
+      "S2",
+      1320,
+      8,
+      "A\r\nB"
+    ]
+  ]
+}

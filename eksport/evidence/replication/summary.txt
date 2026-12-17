@@ -1,0 +1,23 @@
+3.3.1 {'S1': 20004, 'S2': 20003.5, 'S3': 20004.5}
+3.3.1 1200 files
+D.6 retry original jobs: 1
+D.6 retry revised jobs: 1
+D.6 reload original jobs: 2
+D.6 reload revised jobs: 1
+D.6 changed original jobs: 2
+D.6 changed revised jobs: 2
+Table 3.8 250000 all MiB: 85.50 seconds: 0.386 bytes: 9775183
+Table 3.8 250000 batch MiB: 16.38 seconds: 0.33 bytes: 9775183
+Table 3.8 500000 all MiB: 157.25 seconds: 0.804 bytes: 19846613
+Table 3.8 500000 batch MiB: 18.38 seconds: 0.664 bytes: 19846613
+Table 3.8 1000000 all MiB: 300.63 seconds: 1.626 bytes: 39989469
+Table 3.8 1000000 batch MiB: 20.59 seconds: 1.326 bytes: 39989469
+Fig. 3.8 1 clients, paired differences (ms): [143.12, 85.01, 44.98, 138.98, 112.9, 112.56] median: 112.73
+Fig. 3.8 4 clients, paired differences (ms): [73.14, 189.66, 9.52, 16.71, 46.78, 49.27] median: 48.03
+Fig. 3.8 8 clients, paired differences (ms): [121.17, -14.01, 120.24, 150.01, 186.7, -2.85] median: 120.71
+Table 3.12 1 workers, files/s: 11.85
+Table 3.12 2 workers, files/s: 22.02
+Table 3.12 4 workers, files/s: 36.58
+Table 3.13 mean: 1.223 max: 2.53 block: 2 position: 7
+Table 3.13 mean: 0.217 max: 1.429 block: 2 position: 7
+Table 3.13 mean: 0.226 max: 1.551 block: 2 position: 7

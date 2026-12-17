@@ -1,0 +1,197 @@
+[
+  {
+    "case": "A",
+    "job_id": "780fe8cceca64431a9d48905cd0964cd",
+    "events": [
+      {
+        "point": "registered",
+        "time_ms": 89.83,
+        "status": {
+          "job_id": "780fe8cceca64431a9d48905cd0964cd",
+          "state": "queued",
+          "attempt_number": 0,
+          "status_url": "/exports/780fe8cceca64431a9d48905cd0964cd"
+        },
+        "file_http": 409,
+        "history": [],
+        "files": []
+      },
+      {
+        "point": "before_complete",
+        "time_ms": 244.22,
+        "status": {
+          "job_id": "780fe8cceca64431a9d48905cd0964cd",
+          "state": "running",
+          "attempt_number": 1,
+          "status_url": "/exports/780fe8cceca64431a9d48905cd0964cd"
+        },
+        "file_http": 409,
+        "history": [
+          {
+            "attempt_id": "a4141fb840bb4c4bb02a42390ac17efd",
+            "number": 1,
+            "outcome": "running"
+          }
+        ],
+        "files": [
+          {
+            "name": "780fe8cceca64431a9d48905cd0964cd.a4141fb840bb4c4bb02a42390ac17efd.csv",
+            "bytes": 244,
+            "sha256": "0d39cd45c557b89b014fb73575a50b6073f1a7f029241a7e9401cbf8b193fb4a"
+          }
+        ]
+      },
+      {
+        "point": "worker_stopped",
+        "time_ms": 247.66,
+        "status": {
+          "job_id": "780fe8cceca64431a9d48905cd0964cd",
+          "state": "running",
+          "attempt_number": 1,
+          "status_url": "/exports/780fe8cceca64431a9d48905cd0964cd"
+        },
+        "file_http": 409,
+        "history": [
+          {
+            "attempt_id": "a4141fb840bb4c4bb02a42390ac17efd",
+            "number": 1,
+            "outcome": "running"
+          }
+        ],
+        "files": [
+          {
+            "name": "780fe8cceca64431a9d48905cd0964cd.a4141fb840bb4c4bb02a42390ac17efd.csv",
+            "bytes": 244,
+            "sha256": "0d39cd45c557b89b014fb73575a50b6073f1a7f029241a7e9401cbf8b193fb4a"
+          }
+        ]
+      },
+      {
+        "point": "recovered",
+        "time_ms": 1314.03,
+        "status": {
+          "job_id": "780fe8cceca64431a9d48905cd0964cd",
+          "state": "succeeded",
+          "attempt_number": 2,
+          "status_url": "/exports/780fe8cceca64431a9d48905cd0964cd",
+          "rows": 6,
+          "bytes": 244,
+          "sha256": "0d39cd45c557b89b014fb73575a50b6073f1a7f029241a7e9401cbf8b193fb4a",
+          "file_url": "/exports/780fe8cceca64431a9d48905cd0964cd/file"
+        },
+        "file_http": 200,
+        "history": [
+          {
+            "attempt_id": "a4141fb840bb4c4bb02a42390ac17efd",
+            "number": 1,
+            "outcome": "expired"
+          },
+          {
+            "attempt_id": "430c95aa68e94941b051de70cb06ff3a",
+            "number": 2,
+            "outcome": "succeeded"
+          }
+        ],
+        "files": [
+          {
+            "name": "780fe8cceca64431a9d48905cd0964cd.430c95aa68e94941b051de70cb06ff3a.csv",
+            "bytes": 244,
+            "sha256": "0d39cd45c557b89b014fb73575a50b6073f1a7f029241a7e9401cbf8b193fb4a"
+          },
+          {
+            "name": "780fe8cceca64431a9d48905cd0964cd.a4141fb840bb4c4bb02a42390ac17efd.csv",
+            "bytes": 244,
+            "sha256": "0d39cd45c557b89b014fb73575a50b6073f1a7f029241a7e9401cbf8b193fb4a"
+          }
+        ]
+      }
+    ],
+    "stale_complete_http": 409
+  },
+  {
+    "case": "B",
+    "job_id": "4efca0819d3b4737a0cf6f946e0bd118",
+    "events": [
+      {
+        "point": "registered",
+        "time_ms": 118.13,
+        "status": {
+          "job_id": "4efca0819d3b4737a0cf6f946e0bd118",
+          "state": "queued",
+          "attempt_number": 0,
+          "status_url": "/exports/4efca0819d3b4737a0cf6f946e0bd118"
+        },
+        "file_http": 409,
+        "history": [],
+        "files": []
+      },
+      {
+        "point": "after_commit_before_reply",
+        "time_ms": 261.73,
+        "status": {
+          "job_id": "4efca0819d3b4737a0cf6f946e0bd118",
+          "state": "succeeded",
+          "attempt_number": 1,
+          "status_url": "/exports/4efca0819d3b4737a0cf6f946e0bd118",
+          "rows": 6,
+          "bytes": 244,
+          "sha256": "0d39cd45c557b89b014fb73575a50b6073f1a7f029241a7e9401cbf8b193fb4a",
+          "file_url": "/exports/4efca0819d3b4737a0cf6f946e0bd118/file"
+        },
+        "file_http": 200,
+        "history": [
+          {
+            "attempt_id": "3170e0ee16a24ef3befed0fc671c6ab8",
+            "number": 1,
+            "outcome": "succeeded"
+          }
+        ],
+        "files": [
+          {
+            "name": "4efca0819d3b4737a0cf6f946e0bd118.3170e0ee16a24ef3befed0fc671c6ab8.csv",
+            "bytes": 244,
+            "sha256": "0d39cd45c557b89b014fb73575a50b6073f1a7f029241a7e9401cbf8b193fb4a"
+          }
+        ]
+      },
+      {
+        "point": "repeated_complete",
+        "time_ms": 543.97,
+        "status": {
+          "job_id": "4efca0819d3b4737a0cf6f946e0bd118",
+          "state": "succeeded",
+          "attempt_number": 1,
+          "status_url": "/exports/4efca0819d3b4737a0cf6f946e0bd118",
+          "rows": 6,
+          "bytes": 244,
+          "sha256": "0d39cd45c557b89b014fb73575a50b6073f1a7f029241a7e9401cbf8b193fb4a",
+          "file_url": "/exports/4efca0819d3b4737a0cf6f946e0bd118/file"
+        },
+        "file_http": 200,
+        "history": [
+          {
+            "attempt_id": "3170e0ee16a24ef3befed0fc671c6ab8",
+            "number": 1,
+            "outcome": "succeeded"
+          }
+        ],
+        "files": [
+          {
+            "name": "4efca0819d3b4737a0cf6f946e0bd118.3170e0ee16a24ef3befed0fc671c6ab8.csv",
+            "bytes": 244,
+            "sha256": "0d39cd45c557b89b014fb73575a50b6073f1a7f029241a7e9401cbf8b193fb4a"
+          }
+        ]
+      }
+    ],
+    "first_reply_delivered": false,
+    "server_complete_codes": [
+      200,
+      200
+    ],
+    "worker_observed": [
+      "RemoteDisconnected",
+      "200"
+    ]
+  }
+]

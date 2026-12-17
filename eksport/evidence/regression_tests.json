@@ -1,0 +1,81 @@
+{
+  "scenarios": [
+    {
+      "test": "Одночасна реєстрація",
+      "result": "PASS",
+      "observed": "2 × HTTP 202, спільний job_id"
+    },
+    {
+      "test": "Конфлікт ключа",
+      "result": "PASS",
+      "observed": "HTTP 409"
+    },
+    {
+      "test": "Межі доступу",
+      "result": "PASS",
+      "observed": "неготовий файл 409, чужий стан і файл 404, службовий API 403"
+    },
+    {
+      "test": "Зупинка процесу посеред вибірки",
+      "result": "PASS",
+      "observed": "2 записи, 125 байт у тимчасовому файлі, завантаження 409"
+    },
+    {
+      "test": "Повторний експорт з початку",
+      "result": "PASS",
+      "observed": "спроба 2, той самий job_id, записи 2–7, побайтовий збіг, 244 байти"
+    },
+    {
+      "test": "Запізніла спроба",
+      "result": "PASS",
+      "observed": "подовження й підтвердження 409, опублікований CSV збережено"
+    },
+    {
+      "test": "Повтор підтвердження",
+      "result": "PASS",
+      "observed": "HTTP 200, незмінний SHA-256"
+    },
+    {
+      "test": "Перезапуск керування",
+      "result": "PASS",
+      "observed": "збережено завдання та файл після перезапуску процесу"
+    },
+    {
+      "test": "Порожня вибірка",
+      "result": "PASS",
+      "observed": "0 записів, у CSV лише заголовок"
+    },
+    {
+      "test": "Конкурентний запит роботи",
+      "result": "PASS",
+      "observed": "одна видача (200), другий запит отримав 204"
+    }
+  ],
+  "recovery_trace": [
+    {
+      "elapsed_s": 0.056,
+      "event": "queued",
+      "job_id": "a7ea928d83564fb6a0d7501f29475310"
+    },
+    {
+      "elapsed_s": 0.143,
+      "event": "running",
+      "attempt": 1,
+      "partial_rows": 2,
+      "partial_bytes": 125
+    },
+    {
+      "elapsed_s": 0.144,
+      "event": "worker_killed",
+      "attempt": 1
+    },
+    {
+      "elapsed_s": 1.9,
+      "event": "succeeded",
+      "attempt": 2,
+      "records": 6,
+      "bytes": 244,
+      "sha256": "0d39cd45c557b89b014fb73575a50b6073f1a7f029241a7e9401cbf8b193fb4a"
+    }
+  ]
+}

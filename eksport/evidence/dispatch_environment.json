@@ -1,0 +1,12 @@
+{
+  "python": "3.12.16",
+  "sqlite": "3.53.1",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "x86_64",
+  "repeats": 6,
+  "seed": 31711,
+  "poll_pause_ms": 200,
+  "signal_wait_ms": 1000,
+  "batch_rows": 1024,
+  "rows_per_job": 50000
+}

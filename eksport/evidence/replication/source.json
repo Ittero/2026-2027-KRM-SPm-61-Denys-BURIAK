@@ -1,0 +1,36 @@
+{
+  "selector": {
+    "version": "v1",
+    "from_id": 20,
+    "to_id": 22,
+    "format": "csv"
+  },
+  "initial_size": 12,
+  "tests": [
+    {
+      "test": "empty",
+      "job": {
+        "job_id": "f60b05ff44524f9bad8a105719b3867d",
+        "state": "succeeded",
+        "attempt_number": 1,
+        "status_url": "/exports/f60b05ff44524f9bad8a105719b3867d",
+        "rows": 0,
+        "bytes": 46,
+        "sha256": "edafca23cc7800691bcd52ed7b12f81f5dcbb3a186cc268568e57f1fa5834d40",
+        "file_url": "/exports/f60b05ff44524f9bad8a105719b3867d/file"
+      },
+      "download_response": 200
+    },
+    {
+      "test": "missing",
+      "job": {
+        "job_id": "0abf735f5dca4cd6be795d658a77f5f2",
+        "state": "failed",
+        "attempt_number": 1,
+        "status_url": "/exports/0abf735f5dca4cd6be795d658a77f5f2",
+        "error": "SOURCE_UNAVAILABLE"
+      },
+      "download_response": 409
+    }
+  ]
+}

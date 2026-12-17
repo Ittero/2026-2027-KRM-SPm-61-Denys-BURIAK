@@ -1,0 +1,35 @@
+{
+  "request": {
+    "version": "v1",
+    "from_id": 2,
+    "to_id": 7,
+    "format": "csv"
+  },
+  "registration": {
+    "job_id": "dada9f4f59dc41bbbd3309b7f0fb44b1",
+    "state": "queued",
+    "attempt_number": 0,
+    "status_url": "/exports/dada9f4f59dc41bbbd3309b7f0fb44b1"
+  },
+  "before_ready": 409,
+  "final_status": {
+    "job_id": "dada9f4f59dc41bbbd3309b7f0fb44b1",
+    "state": "succeeded",
+    "attempt_number": 1,
+    "status_url": "/exports/dada9f4f59dc41bbbd3309b7f0fb44b1",
+    "rows": 6,
+    "bytes": 244,
+    "sha256": "0d39cd45c557b89b014fb73575a50b6073f1a7f029241a7e9401cbf8b193fb4a",
+    "file_url": "/exports/dada9f4f59dc41bbbd3309b7f0fb44b1/file"
+  },
+  "history": [
+    {
+      "number": 1,
+      "started": 1796849200.4506295,
+      "ended": 1796849200.4533231,
+      "outcome": "succeeded"
+    }
+  ],
+  "download_status": 200,
+  "verified": true
+}
